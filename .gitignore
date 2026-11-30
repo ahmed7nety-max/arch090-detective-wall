@@ -1,0 +1,7 @@
+# Local browser and test output; never publish these artifacts.
+node_modules/
+test-results/
+playwright-report/
+coverage/
+*.log
+
