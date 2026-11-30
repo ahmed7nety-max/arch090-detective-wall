@@ -102,12 +102,12 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) moveCursor(null);
 });
 
-let muted=true,unlocked=false;const clip=new Audio('paper.mp3'), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let muted=true,unlocked=false;const clip=new Audio('paper.mp3?v=page-rustle'), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tilt={x:0,y:0,targetX:0,targetY:0,frame:0};
 const status=s=>$('status').textContent=s;
-function rustle(){if(!muted&&unlocked){clip.currentTime=0;clip.play().catch(()=>{});}}
+function rustle(){if(!muted&&unlocked&&clip.paused){clip.currentTime=0;clip.play().catch(()=>{});}}
 addEventListener('pointerdown',()=>{unlocked=true;},{once:true});
-$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'Sound off':'Sound on';$('mute').setAttribute('aria-pressed',!muted);rustle();};
+$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'Sound off':'Sound on';$('mute').setAttribute('aria-pressed',!muted);if(muted)clip.pause();else rustle();};
 function apply(anim=false){world.classList.toggle('anim',anim);world.style.transform=`translate(${view.x}px,${view.y}px) scale(${view.s})`; $('zoom').textContent=Math.round(view.s*100)+'%';}
 function fitBox(x0,y0,x1,y1,pad){const s=Math.min(innerWidth/(x1-x0),(innerHeight-140)/(y1-y0))*pad;view={s,x:innerWidth/2-s*(x0+x1)/2,y:innerHeight/2+10-s*(y0+y1)/2};}
 function overview(){fitBox(0,0,W,H,.96);zoomed=false;apply(true);clearHover();resetTilt(true);}

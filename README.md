@@ -22,3 +22,6 @@ For publication, put the contents of site/ at the root of a public GitHub reposi
 
 The functional headless session passed eight of ten grouped checks: asset loading/professor UI, zone hover/zoom/back, wheel/pan, note editing/duplicate/undo/redo, photo chooser/drop snapping, string creation, export/reload persistence, and absence of JavaScript errors. Resize-handle access and mobile toolbar clicks exposed overlap bugs; these were patched afterward. Final JavaScript/Python syntax and slot metadata checks passed. Those UI fixes, subsequent depth/pin alignment polish, audible sound, 60 fps performance, real phones, and live Supabase integration were not browser-retested. One initial harness launch aborted on a visibility assertion before the functional session. See SITE-TEST-RESULTS.json at the project root. All test browser/server processes were closed. Temporary browser artifacts remain in the ignored .browser-check directory because automated policy blocked recursive cleanup.
 
+## Audio credit
+
+The hover sound is a short edit of [Paper Rustle by BenjaminNelan](https://freesound.org/people/BenjaminNelan/sounds/353125/), released under CC0.
