@@ -1,7 +1,7 @@
 ﻿<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#252c35"><title>ARCH090 · The investigation</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header class="chrome"><div class="identity"><b>ARCH<span>090</span></b><div>EXPLORING SPACE<small>The investigation wall</small></div></div><div class="actions"><span id="status" role="status">Opening case…</span><span id="people"></span><button id="share-cursor" hidden aria-pressed="false">Share cursor</button><button id="back">← Wall</button><button id="mute" aria-pressed="false">Sound off</button><button id="edit" hidden>Edit wall</button></div></header>
+<header class="chrome"><div class="identity"><b>ARCH<span>090</span></b><div>EXPLORING SPACE<small>The investigation wall</small></div></div><div class="actions"><span id="status" role="status">Opening case…</span><span id="people"></span><button id="share-cursor" hidden aria-haspopup="dialog" aria-label="Live cursor settings" aria-pressed="true">Cursor on</button><button id="back">← Wall</button><button id="mute" aria-pressed="false">Sound off</button><button id="edit" hidden>Edit wall</button></div></header>
 <main id="stage" aria-label="Investigation board"><div id="world"><div id="board"><img id="wall" src="cork.jpg" alt="Cork board in a wooden frame" draggable="false"><div id="glow"></div><svg id="strings" viewBox="0 0 7200 4800" aria-label="Evidence connections"></svg><div id="cursors" aria-hidden="true"></div></div></div></main>
 <aside id="tools" aria-label="Add to wall"><small>ADD EVIDENCE</small><div id="pieces"></div><hr><button id="string">↗ Red string</button><button id="amber">⇢ Suspected link</button><button id="photo">＋ Photo</button><hr><div class="paired"><button id="undo">Undo</button><button id="redo">Redo</button></div><button id="export">Export wall ↓</button><button id="import">Import wall ↑</button><input id="importfile" type="file" accept="application/json" hidden></aside>
 <div id="inspector" aria-label="Selected item tools"><span id="selection">Paper</span><label>Size <input id="font" type="number" min="12" max="120" value="28"></label><select id="ink" aria-label="Ink colour"><option value="#233f78">Blue ink</option><option value="#262323">Black ink</option><option value="#a52b32">Red ink</option></select><button id="forward" title="Bring forward">↑ Layer</button><button id="backward" title="Send back">↓ Layer</button><button id="duplicate">Duplicate</button><button id="delete">Delete</button></div>
@@ -9,9 +9,9 @@
 <div id="loading"><span class="loader"></span><b>Opening the case</b><small>Pinning the evidence, one piece at a time.</small></div>
 <dialog id="login"><form id="loginform"><small>THE INVESTIGATION TEAM</small><h1>Take your place<br>at the wall.</h1><label>Your name<input id="name" maxlength="30" required placeholder="Ahmed" autocomplete="nickname"></label><label id="passwordlabel">Shared passphrase<input id="password" type="password" autocomplete="current-password"></label><p id="loginmessage">Everyone sees your changes as you make them.</p><div class="paired"><button type="button" id="cancel">Cancel</button><button type="submit">Enter studio →</button></div></form></dialog>
 <dialog id="cursor-dialog" aria-labelledby="cursor-title"><form id="cursor-form">
-<h1 id="cursor-title">Share your cursor</h1>
-<p>Anyone on this board can see your pointer while you share it.</p>
+<h1 id="cursor-title">Live cursor</h1>
+<p>People on this board can see your pointer while it is over the wall. Your name is optional.</p>
 <label>Display name (optional)<input id="cursor-name" maxlength="30" placeholder="Guest" autocomplete="nickname"></label>
-<div class="paired"><button type="button" id="cursor-cancel">Cancel</button><button type="submit">Share cursor</button></div>
+<div class="paired"><button type="button" id="cursor-cancel">Cancel</button><button type="button" id="cursor-hide">Hide cursor</button><button type="submit" id="cursor-save">Save name</button></div>
 </form></dialog>
-<input id="file" type="file" accept="image/*" hidden><script src="config.js"></script><script src="app.js?v=live-cursors-1" defer></script></body></html>
+<input id="file" type="file" accept="image/*" hidden><script src="config.js"></script><script src="app.js?v=live-cursors-2" defer></script></body></html>
