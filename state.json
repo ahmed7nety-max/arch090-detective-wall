@@ -1,1 +1,1845 @@
-{"version":3,"items":[{"id":"folder","kind":"paper","x":3010.0,"y":1670.0,"w":1180,"h":840,"r":2.04,"z":18.0,"order":83,"zone":"THE CASE","asset":"parts/folder.png","fields":[{"label":"SUBJECT:","x":625.4,"y":238.3,"w":495.6,"h":45.0},{"label":"INVESTIGATOR:","x":625.4,"y":330.70000000000005,"w":495.6,"h":45.0},{"label":"DATE OPENED:","x":625.4,"y":423.1,"w":495.6,"h":45.0},{"label":"ONE-LINE THEORY:","x":625.4,"y":515.5,"w":495.6,"h":45.0}],"slots":[],"pin":{"x":590.0,"y":50.4,"color":"red"},"fix":"none","values":{"3":"We experience a building with the whole body, not as a picture: solid, cavity and plane are three readings of one outline.","2":"24.11.2026","1":"Ahmed Abdelaziz \u0026 Fadi Sakalaki","0":"Solid, Cavity, Plane - Rasmussen, Experiencing Architecture, Ch. II-IV"}},{"id":"casep","kind":"paper","x":3090.0,"y":1777.5,"w":480,"h":605,"r":5.1,"z":20.0,"order":84,"zone":"THE CASE","asset":"parts/casep.png","fields":[{"label":"THE SPACE:","x":30.0,"y":507.68,"w":422.0,"h":43.2}],"slots":[{"x":28,"y":28,"w":424,"h":424}],"pin":{"x":240.0,"y":36.3,"color":"red"},"fix":"pin","values":{"0":"Solid / Cavity / Plane / Line"},"photos":{"0":"media/vase-triad.jpg"}},{"id":"sc1","kind":"paper","x":270.0,"y":578.0,"w":400,"h":504,"r":4.748451234626773,"z":16.0,"order":57,"zone":"THE SCENE","asset":"parts/sc1.png","fields":[{"label":"SITE · VIEW 1:","x":26.0,"y":422.48,"w":350.0,"h":36.0}],"slots":[{"x":24,"y":24,"w":352,"h":352}],"pin":{"x":200.0,"y":30.24,"color":"blue"},"fix":"pin","values":{"0":"Via di Monte Vecchio - dark, narrow passage"},"photos":{"0":"media/via-monte-vecchio.jpg"}},{"id":"sc2","kind":"paper","x":760.0,"y":618.0,"w":400,"h":504,"r":-2.052708833342011,"z":18.0,"order":58,"zone":"THE SCENE","asset":"parts/sc2.png","fields":[{"label":"SITE · VIEW 2:","x":26.0,"y":422.48,"w":350.0,"h":36.0}],"slots":[{"x":24,"y":24,"w":352,"h":352}],"pin":{"x":200.0,"y":30.24,"color":"blue"},"fix":"tape","values":{"0":"S. Maria della Pace - sunlit court"},"photos":{"0":"media/santa-maria-della-pace.jpg"}},{"id":"sccard","kind":"paper","x":1000.0,"y":1100.0,"w":640,"h":300,"r":-0.4879952585709731,"z":12.0,"order":60,"zone":"THE SCENE","asset":"parts/sccard.png","fields":[{"label":"WHERE:","x":32.0,"y":109.6,"w":576.0,"h":39.6},{"label":"WHEN:","x":32.0,"y":187.6,"w":576.0,"h":39.6},{"label":"HOW:","x":32.0,"y":265.6,"w":576.0,"h":39.6}],"slots":[],"pin":{"x":563.2,"y":26,"color":"blue"},"fix":"pin","values":{"2":"Compression and release: dark, narrow passage to sunlit court","1":"c. 1660","0":"Via di Monte Vecchio to S. Maria della Pace"}},{"id":"evA","kind":"paper","x":2580.0,"y":565.5,"w":420,"h":529,"r":6.011214623063987,"z":16.0,"order":62,"zone":"EVIDENCE","asset":"parts/evA.png","fields":[{"label":"EXHIBIT A","x":27.0,"y":443.74,"w":368.0,"h":37.800000000000004},{"label":"WHAT IT SHOWS:","x":27.0,"y":485.74,"w":368.0,"h":37.800000000000004}],"slots":[{"x":25,"y":25,"w":370,"h":370}],"pin":{"x":210.0,"y":31.74,"color":"red"},"fix":"pin","values":{"1":"Solids read as peaks and spires.","0":"Copenhagen City Hall - Nyrop - p. 54"},"photos":{"0":"media/copenhagen-city-hall.jpg"}},{"id":"evB","kind":"paper","x":3120.0,"y":605.5,"w":420,"h":529,"r":-0.1011259713761155,"z":18.0,"order":63,"zone":"EVIDENCE","asset":"parts/evB.png","fields":[{"label":"EXHIBIT B","x":27.0,"y":443.74,"w":368.0,"h":37.800000000000004},{"label":"WHAT IT SHOWS:","x":27.0,"y":485.74,"w":368.0,"h":37.800000000000004}],"slots":[{"x":25,"y":25,"w":370,"h":370}],"pin":{"x":210.0,"y":31.74,"color":"red"},"fix":"pin","values":{"1":"Cavities read as courts hollowed out of the block.","0":"Police Headquarters - p. 54"},"photos":{"0":"media/police-headquarters.jpg"}},{"id":"evC","kind":"paper","x":3660.0,"y":555.5,"w":420,"h":529,"r":6.290059045189006,"z":20.0,"order":64,"zone":"EVIDENCE","asset":"parts/evC.png","fields":[{"label":"EXHIBIT C","x":27.0,"y":443.74,"w":368.0,"h":37.800000000000004},{"label":"WHAT IT SHOWS:","x":27.0,"y":485.74,"w":368.0,"h":37.800000000000004}],"slots":[{"x":25,"y":25,"w":370,"h":370}],"pin":{"x":210.0,"y":31.74,"color":"red"},"fix":"pin","values":{"1":"Concave niches and convex half-columns create order and harmony.","0":"Porta di Santo Spirito - Sangallo - pp. 56-57"},"photos":{"0":"media/porta-santo-spirito.jpg"}},{"id":"evD","kind":"paper","x":4200.0,"y":595.5,"w":420,"h":529,"r":0.9024187021915521,"z":12.0,"order":65,"zone":"EVIDENCE","asset":"parts/evD.png","fields":[{"label":"EXHIBIT D","x":27.0,"y":443.74,"w":368.0,"h":37.800000000000004},{"label":"WHAT IT SHOWS:","x":27.0,"y":485.74,"w":368.0,"h":37.800000000000004}],"slots":[{"x":25,"y":25,"w":370,"h":370}],"pin":{"x":210.0,"y":31.74,"color":"red"},"fix":"pin","values":{"1":"Hard against soft, light bodies in dark recesses: restless and dramatic.","0":"Porta Pia - Michelangelo - pp. 58-59"},"photos":{"0":"media/porta-pia.jpg"}},{"id":"se0","kind":"paper","x":230.0,"y":1808.0841179447,"w":400,"h":250,"r":1.40514554474939,"z":20.0,"order":74,"zone":"SENSORY TRACES","asset":"parts/se0.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Copenhagen City Hall - p. 54","0":"Weight and silhouette, seen from outside."}},{"id":"se1","kind":"paper","x":700.0,"y":1824.0502042237167,"w":400,"h":250,"r":6.166475543598515,"z":12.0,"order":75,"zone":"SENSORY TRACES","asset":"parts/se1.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Police Headquarters - p. 54","0":"Moving through hollowed space, light and echo."}},{"id":"se2","kind":"paper","x":1170.0,"y":1819.3387383619472,"w":400,"h":250,"r":2.8613137058892026,"z":14.0,"order":76,"zone":"SENSORY TRACES","asset":"parts/se2.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Cave temple at Carli, India - p. 49","0":"Space made by removing rock."}},{"id":"se3","kind":"paper","x":1640.0,"y":1790.7702033342975,"w":400,"h":250,"r":5.19802556213419,"z":16.0,"order":77,"zone":"SENSORY TRACES","asset":"parts/se3.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Porta di Santo Spirito - pp. 56-57","0":"Calm intervals: order and harmony."}},{"id":"se4","kind":"paper","x":230.0,"y":2147.3392729640773,"w":400,"h":250,"r":-4.299318484032427,"z":18.0,"order":78,"zone":"SENSORY TRACES","asset":"parts/se4.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Porta Pia - pp. 58-59","0":"Hard against soft: restless and dramatic."}},{"id":"se5","kind":"paper","x":700.0,"y":2142.2290551969577,"w":400,"h":250,"r":-1.109762225809541,"z":20.0,"order":79,"zone":"SENSORY TRACES","asset":"parts/se5.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Via di Monte Vecchio to S. Maria della Pace - pp. 66-71","0":"Compression and release: narrow passage to sunlit court."}},{"id":"se6","kind":"paper","x":1170.0,"y":2160.5565387570473,"w":400,"h":250,"r":1.7353934189300553,"z":12.0,"order":80,"zone":"SENSORY TRACES","asset":"parts/se6.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Doge\u0027s Palace - pp. 85-86","0":"Checkered marble makes the heavy top read as light."}},{"id":"se7","kind":"paper","x":1640.0,"y":2156.9097786283824,"w":400,"h":250,"r":5.946069940362805,"z":14.0,"order":81,"zone":"SENSORY TRACES","asset":"parts/se7.png","fields":[{"label":"OBSERVED:","x":20.0,"y":90.9,"w":360.0,"h":32.4},{"label":"WHERE IN THE SPACE:","x":20.0,"y":188.4,"w":360.0,"h":32.4}],"slots":[],"pin":{"x":352.0,"y":26,"color":"white"},"fix":"pin","values":{"1":"Pessac, Le Corbusier - pp. 94-96","0":"Color planes without volume."}},{"id":"su1","kind":"paper","x":4980.0,"y":1790.0,"w":440,"h":600,"r":-2.4534396352722885,"z":14.0,"order":86,"zone":"SUSPECTS","asset":"parts/su1.png","fields":[{"label":"CONCEPT:","x":26.0,"y":468.6,"w":388.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":384}],"pin":{"x":220.0,"y":36.0,"color":"red"},"fix":"pin","values":{"0":"SOLID - weight and silhouette"},"photos":{"0":"media/solid-diagram.jpg"}},{"id":"su2","kind":"paper","x":5630.0,"y":1820.0,"w":440,"h":600,"r":0.984744642896121,"z":16.0,"order":87,"zone":"SUSPECTS","asset":"parts/su2.png","fields":[{"label":"CONCEPT:","x":26.0,"y":468.6,"w":388.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":384}],"pin":{"x":220.0,"y":36.0,"color":"red"},"fix":"pin","values":{"0":"CAVITY - moving through hollowed space"},"photos":{"0":"media/cavity-diagram.jpg"}},{"id":"su3","kind":"paper","x":6280.0,"y":1790.0,"w":440,"h":600,"r":2.5275984828756353,"z":18.0,"order":88,"zone":"SUSPECTS","asset":"parts/su3.png","fields":[{"label":"CONCEPT:","x":26.0,"y":468.6,"w":388.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":384}],"pin":{"x":220.0,"y":36.0,"color":"red"},"fix":"pin","values":{"0":"PLANE / LINE - color and surface"},"photos":{"0":"media/plane-diagram.jpg"}},{"id":"th1","kind":"paper","x":240.0,"y":3020.0,"w":560,"h":500,"r":0.6366924813574552,"z":12.0,"order":90,"zone":"THEORY","asset":"parts/th1.png","fields":[{"label":"QUOTE:","x":47.6,"y":310.6,"w":464.79999999999995,"h":39.6},{"label":"SOURCE, PAGE:","x":47.6,"y":451.0,"w":464.79999999999995,"h":39.6}],"slots":[],"pin":{"x":280.0,"y":30.0,"color":"yellow"},"fix":"pin","values":{"1":"Steen Eiler Rasmussen, Experiencing Architecture, p. 40","0":"\"you breathe the air of the place, hear its sounds\""}},{"id":"th2","kind":"paper","x":900.0,"y":3040.0,"w":560,"h":500,"r":2.72316884265392,"z":14.0,"order":91,"zone":"THEORY","asset":"parts/th2.png","fields":[{"label":"QUOTE:","x":47.6,"y":310.6,"w":464.79999999999995,"h":39.6},{"label":"SOURCE, PAGE:","x":47.6,"y":451.0,"w":464.79999999999995,"h":39.6}],"slots":[],"pin":{"x":280.0,"y":30.0,"color":"yellow"},"fix":"pin","values":{"1":"Steen Eiler Rasmussen, Experiencing Architecture, p. 71","0":"\"The little entrance court has become a stage\""}},{"id":"th3","kind":"paper","x":1560.0,"y":3010.0,"w":560,"h":500,"r":-4.003560948705879,"z":16.0,"order":92,"zone":"THEORY","asset":"parts/th3.png","fields":[{"label":"QUOTE:","x":47.6,"y":310.6,"w":464.79999999999995,"h":39.6},{"label":"SOURCE, PAGE:","x":47.6,"y":451.0,"w":464.79999999999995,"h":39.6}],"slots":[],"pin":{"x":280.0,"y":30.0,"color":"yellow"},"fix":"pin","values":{"1":"Steen Eiler Rasmussen, Experiencing Architecture, p. 85","0":"\"figured color planes\""}},{"id":"ver","kind":"paper","x":3100.0,"y":2990.0,"w":1000,"h":500,"r":3.4802874541787205,"z":20.0,"order":94,"zone":"VERDICT","asset":"parts/ver.png","fields":[{"label":"WHAT THIS SPACE IS REALLY ABOUT:","x":50.0,"y":183.1,"w":900.0,"h":66.60000000000001},{"label":"BECAUSE:","x":50.0,"y":378.1,"w":900.0,"h":66.60000000000001}],"slots":[],"pin":{"x":500.0,"y":30.0,"color":"red"},"fix":"pin","values":{"1":"Solid, cavity, contrast and plane make different atmospheres: permanence, enclosure, drama and lightness.","0":"Architecture is experienced with the whole body, not as a picture."}},{"id":"pr1","kind":"paper","x":4980.0,"y":3041.5,"w":440,"h":457,"r":-0.34267245183573963,"z":14.0,"order":96,"zone":"PRECEDENTS","asset":"parts/pr1.png","fields":[{"label":"PROJECT / FILM / ARTWORK:","x":28.0,"y":368.0,"w":386.0,"h":39.6},{"label":"WHY IT MATTERS:","x":28.0,"y":412.0,"w":386.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":291}],"pin":{"x":220.0,"y":27.419999999999998,"color":"blue"},"fix":"tape","values":{"1":"Rugs turn a carved facade into figured color planes.","0":"S. Mark\u0027s Square, Venice - p. 84"},"photos":{"0":"media/st-marks-square.jpg"}},{"id":"pr2","kind":"paper","x":5630.0,"y":3071.5,"w":440,"h":457,"r":-5.101869939798633,"z":16.0,"order":97,"zone":"PRECEDENTS","asset":"parts/pr2.png","fields":[{"label":"PROJECT / FILM / ARTWORK:","x":28.0,"y":368.0,"w":386.0,"h":39.6},{"label":"WHY IT MATTERS:","x":28.0,"y":412.0,"w":386.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":291}],"pin":{"x":220.0,"y":27.419999999999998,"color":"blue"},"fix":"tape","values":{"1":"Checkered marble makes the massive upper part read as a light, tent-like surface.","0":"Doge\u0027s Palace - pp. 85-86"},"photos":{"0":"media/doges-palace.jpg"}},{"id":"pr3","kind":"paper","x":6280.0,"y":3041.5,"w":440,"h":457,"r":-3.1204559363733595,"z":18.0,"order":98,"zone":"PRECEDENTS","asset":"parts/pr3.png","fields":[{"label":"PROJECT / FILM / ARTWORK:","x":28.0,"y":368.0,"w":386.0,"h":39.6},{"label":"WHY IT MATTERS:","x":28.0,"y":412.0,"w":386.0,"h":39.6}],"slots":[{"x":26,"y":26,"w":388,"h":291}],"pin":{"x":220.0,"y":27.419999999999998,"color":"blue"},"fix":"tape","values":{"1":"Smooth painted houses become color planes without volume.","0":"Pessac - Le Corbusier - pp. 94-96"},"photos":{"0":"media/pessac.jpg"}},{"id":"le1","kind":"paper","x":5505.0,"y":3955.0,"w":290,"h":290,"r":5.194305415732515,"z":22.799999999999997,"order":108,"zone":"LEADS","asset":"parts/le1.png","fields":[{"label":"Question","x":23.2,"y":87.0,"w":243.6,"h":174.0}],"slots":[],"pin":{"x":145.0,"y":26,"color":"yellow"},"fix":"none","values":{"0":"Is a louvred wall a solid, a cavity, a plane, or Rasmussen\u0027s line between them?"}}]}
+{
+  "version": 3,
+  "items": [
+    {
+      "id": "folder",
+      "kind": "paper",
+      "x": 3010.0,
+      "y": 1670.0,
+      "w": 1180,
+      "h": 840,
+      "r": 2.04,
+      "z": 18.0,
+      "order": 83,
+      "zone": "THE CASE",
+      "asset": "parts/folder.png",
+      "fields": [
+        {
+          "label": "SUBJECT:",
+          "x": 625.4,
+          "y": 238.3,
+          "w": 495.6,
+          "h": 45.0
+        },
+        {
+          "label": "INVESTIGATOR:",
+          "x": 625.4,
+          "y": 330.70000000000005,
+          "w": 495.6,
+          "h": 45.0
+        },
+        {
+          "label": "DATE OPENED:",
+          "x": 625.4,
+          "y": 423.1,
+          "w": 495.6,
+          "h": 45.0
+        },
+        {
+          "label": "ONE-LINE THEORY:",
+          "x": 625.4,
+          "y": 515.5,
+          "w": 495.6,
+          "h": 45.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 590.0,
+        "y": 50.4,
+        "color": "red"
+      },
+      "fix": "none",
+      "values": {
+        "3": "We experience a building with the whole body, not as a picture: solid, cavity and plane are three readings of one outline.",
+        "2": "24.11.2026",
+        "1": "Ahmed Abdelaziz & Fadi Sakalaki",
+        "0": "Solid, Cavity, Plane - Rasmussen, Experiencing Architecture, Ch. II-IV"
+      }
+    },
+    {
+      "id": "casep",
+      "kind": "paper",
+      "x": 3090.0,
+      "y": 1777.5,
+      "w": 480,
+      "h": 605,
+      "r": 5.1,
+      "z": 20.0,
+      "order": 84,
+      "zone": "THE CASE",
+      "asset": "parts/casep.png",
+      "fields": [
+        {
+          "label": "THE SPACE:",
+          "x": 30.0,
+          "y": 507.68,
+          "w": 422.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 28,
+          "y": 28,
+          "w": 424,
+          "h": 424
+        }
+      ],
+      "pin": {
+        "x": 240.0,
+        "y": 36.3,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "Solid / Cavity / Plane / Line"
+      },
+      "photos": {
+        "0": "media/vase-triad.jpg"
+      }
+    },
+    {
+      "id": "sc1",
+      "kind": "paper",
+      "x": 270.0,
+      "y": 578.0,
+      "w": 400,
+      "h": 504,
+      "r": 4.748451234626773,
+      "z": 16.0,
+      "order": 57,
+      "zone": "THE SCENE",
+      "asset": "parts/sc1.png",
+      "fields": [
+        {
+          "label": "SITE · VIEW 1:",
+          "x": 26.0,
+          "y": 422.48,
+          "w": 350.0,
+          "h": 36.0
+        }
+      ],
+      "slots": [
+        {
+          "x": 24,
+          "y": 24,
+          "w": 352,
+          "h": 352
+        }
+      ],
+      "pin": {
+        "x": 200.0,
+        "y": 30.24,
+        "color": "blue"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "Via di Monte Vecchio - dark, narrow passage"
+      },
+      "photos": {
+        "0": "media/via-monte-vecchio.jpg"
+      }
+    },
+    {
+      "id": "sc2",
+      "kind": "paper",
+      "x": 760.0,
+      "y": 618.0,
+      "w": 400,
+      "h": 504,
+      "r": -2.052708833342011,
+      "z": 18.0,
+      "order": 58,
+      "zone": "THE SCENE",
+      "asset": "parts/sc2.png",
+      "fields": [
+        {
+          "label": "SITE · VIEW 2:",
+          "x": 26.0,
+          "y": 422.48,
+          "w": 350.0,
+          "h": 36.0
+        }
+      ],
+      "slots": [
+        {
+          "x": 24,
+          "y": 24,
+          "w": 352,
+          "h": 352
+        }
+      ],
+      "pin": {
+        "x": 200.0,
+        "y": 30.24,
+        "color": "blue"
+      },
+      "fix": "tape",
+      "values": {
+        "0": "S. Maria della Pace - sunlit court"
+      },
+      "photos": {
+        "0": "media/santa-maria-della-pace.jpg"
+      }
+    },
+    {
+      "id": "sccard",
+      "kind": "paper",
+      "x": 1000.0,
+      "y": 1100.0,
+      "w": 640,
+      "h": 300,
+      "r": -0.4879952585709731,
+      "z": 12.0,
+      "order": 60,
+      "zone": "THE SCENE",
+      "asset": "parts/sccard.png",
+      "fields": [
+        {
+          "label": "WHERE:",
+          "x": 32.0,
+          "y": 109.6,
+          "w": 576.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHEN:",
+          "x": 32.0,
+          "y": 187.6,
+          "w": 576.0,
+          "h": 39.6
+        },
+        {
+          "label": "HOW:",
+          "x": 32.0,
+          "y": 265.6,
+          "w": 576.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 563.2,
+        "y": 26,
+        "color": "blue"
+      },
+      "fix": "pin",
+      "values": {
+        "2": "Compression and release: dark, narrow passage to sunlit court",
+        "1": "c. 1660",
+        "0": "Via di Monte Vecchio to S. Maria della Pace"
+      }
+    },
+    {
+      "id": "evA",
+      "kind": "paper",
+      "x": 2580.0,
+      "y": 565.5,
+      "w": 420,
+      "h": 529,
+      "r": 6.011214623063987,
+      "z": 16.0,
+      "order": 62,
+      "zone": "EVIDENCE",
+      "asset": "parts/evA.png",
+      "fields": [
+        {
+          "label": "EXHIBIT A",
+          "x": 27.0,
+          "y": 443.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        },
+        {
+          "label": "WHAT IT SHOWS:",
+          "x": 27.0,
+          "y": 485.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        }
+      ],
+      "slots": [
+        {
+          "x": 25,
+          "y": 25,
+          "w": 370,
+          "h": 370
+        }
+      ],
+      "pin": {
+        "x": 210.0,
+        "y": 31.74,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Solids read as peaks and spires.",
+        "0": "Copenhagen City Hall - Nyrop - p. 54"
+      },
+      "photos": {
+        "0": "media/copenhagen-city-hall.jpg"
+      }
+    },
+    {
+      "id": "evB",
+      "kind": "paper",
+      "x": 3120.0,
+      "y": 605.5,
+      "w": 420,
+      "h": 529,
+      "r": -0.1011259713761155,
+      "z": 18.0,
+      "order": 63,
+      "zone": "EVIDENCE",
+      "asset": "parts/evB.png",
+      "fields": [
+        {
+          "label": "EXHIBIT B",
+          "x": 27.0,
+          "y": 443.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        },
+        {
+          "label": "WHAT IT SHOWS:",
+          "x": 27.0,
+          "y": 485.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        }
+      ],
+      "slots": [
+        {
+          "x": 25,
+          "y": 25,
+          "w": 370,
+          "h": 370
+        }
+      ],
+      "pin": {
+        "x": 210.0,
+        "y": 31.74,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Cavities read as courts hollowed out of the block.",
+        "0": "Police Headquarters - p. 54"
+      },
+      "photos": {
+        "0": "media/police-headquarters.jpg"
+      }
+    },
+    {
+      "id": "evC",
+      "kind": "paper",
+      "x": 3660.0,
+      "y": 555.5,
+      "w": 420,
+      "h": 529,
+      "r": 6.290059045189006,
+      "z": 20.0,
+      "order": 64,
+      "zone": "EVIDENCE",
+      "asset": "parts/evC.png",
+      "fields": [
+        {
+          "label": "EXHIBIT C",
+          "x": 27.0,
+          "y": 443.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        },
+        {
+          "label": "WHAT IT SHOWS:",
+          "x": 27.0,
+          "y": 485.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        }
+      ],
+      "slots": [
+        {
+          "x": 25,
+          "y": 25,
+          "w": 370,
+          "h": 370
+        }
+      ],
+      "pin": {
+        "x": 210.0,
+        "y": 31.74,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Concave niches and convex half-columns create order and harmony.",
+        "0": "Porta di Santo Spirito - Sangallo - pp. 56-57"
+      },
+      "photos": {
+        "0": "media/porta-santo-spirito.jpg"
+      }
+    },
+    {
+      "id": "evD",
+      "kind": "paper",
+      "x": 4200.0,
+      "y": 595.5,
+      "w": 420,
+      "h": 529,
+      "r": 0.9024187021915521,
+      "z": 12.0,
+      "order": 65,
+      "zone": "EVIDENCE",
+      "asset": "parts/evD.png",
+      "fields": [
+        {
+          "label": "EXHIBIT D",
+          "x": 27.0,
+          "y": 443.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        },
+        {
+          "label": "WHAT IT SHOWS:",
+          "x": 27.0,
+          "y": 485.74,
+          "w": 368.0,
+          "h": 37.800000000000004
+        }
+      ],
+      "slots": [
+        {
+          "x": 25,
+          "y": 25,
+          "w": 370,
+          "h": 370
+        }
+      ],
+      "pin": {
+        "x": 210.0,
+        "y": 31.74,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Hard against soft, light bodies in dark recesses: restless and dramatic.",
+        "0": "Porta Pia - Michelangelo - pp. 58-59"
+      },
+      "photos": {
+        "0": "media/porta-pia.jpg"
+      }
+    },
+    {
+      "id": "se0",
+      "kind": "paper",
+      "x": 230.0,
+      "y": 1808.0841179447,
+      "w": 400,
+      "h": 250,
+      "r": 1.40514554474939,
+      "z": 20.0,
+      "order": 74,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se0.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Copenhagen City Hall - p. 54",
+        "0": "Weight and silhouette, seen from outside."
+      }
+    },
+    {
+      "id": "se1",
+      "kind": "paper",
+      "x": 700.0,
+      "y": 1824.0502042237167,
+      "w": 400,
+      "h": 250,
+      "r": 6.166475543598515,
+      "z": 12.0,
+      "order": 75,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se1.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Police Headquarters - p. 54",
+        "0": "Moving through hollowed space, light and echo."
+      }
+    },
+    {
+      "id": "se2",
+      "kind": "paper",
+      "x": 1170.0,
+      "y": 1819.3387383619472,
+      "w": 400,
+      "h": 250,
+      "r": 2.8613137058892026,
+      "z": 14.0,
+      "order": 76,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se2.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Cave temple at Carli, India - p. 49",
+        "0": "Space made by removing rock."
+      }
+    },
+    {
+      "id": "se3",
+      "kind": "paper",
+      "x": 1640.0,
+      "y": 1790.7702033342975,
+      "w": 400,
+      "h": 250,
+      "r": 5.19802556213419,
+      "z": 16.0,
+      "order": 77,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se3.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Porta di Santo Spirito - pp. 56-57",
+        "0": "Calm intervals: order and harmony."
+      }
+    },
+    {
+      "id": "se4",
+      "kind": "paper",
+      "x": 230.0,
+      "y": 2147.3392729640773,
+      "w": 400,
+      "h": 250,
+      "r": -4.299318484032427,
+      "z": 18.0,
+      "order": 78,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se4.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Porta Pia - pp. 58-59",
+        "0": "Hard against soft: restless and dramatic."
+      }
+    },
+    {
+      "id": "se5",
+      "kind": "paper",
+      "x": 700.0,
+      "y": 2142.2290551969577,
+      "w": 400,
+      "h": 250,
+      "r": -1.109762225809541,
+      "z": 20.0,
+      "order": 79,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se5.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Via di Monte Vecchio to S. Maria della Pace - pp. 66-71",
+        "0": "Compression and release: narrow passage to sunlit court."
+      }
+    },
+    {
+      "id": "se6",
+      "kind": "paper",
+      "x": 1170.0,
+      "y": 2160.5565387570473,
+      "w": 400,
+      "h": 250,
+      "r": 1.7353934189300553,
+      "z": 12.0,
+      "order": 80,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se6.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Doge's Palace - pp. 85-86",
+        "0": "Checkered marble makes the heavy top read as light."
+      }
+    },
+    {
+      "id": "se7",
+      "kind": "paper",
+      "x": 1640.0,
+      "y": 2156.9097786283824,
+      "w": 400,
+      "h": 250,
+      "r": 5.946069940362805,
+      "z": 14.0,
+      "order": 81,
+      "zone": "SENSORY TRACES",
+      "asset": "parts/se7.png",
+      "fields": [
+        {
+          "label": "OBSERVED:",
+          "x": 20.0,
+          "y": 90.9,
+          "w": 360.0,
+          "h": 32.4
+        },
+        {
+          "label": "WHERE IN THE SPACE:",
+          "x": 20.0,
+          "y": 188.4,
+          "w": 360.0,
+          "h": 32.4
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 352.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Pessac, Le Corbusier - pp. 94-96",
+        "0": "Color planes without volume."
+      }
+    },
+    {
+      "id": "su1",
+      "kind": "paper",
+      "x": 4980.0,
+      "y": 1790.0,
+      "w": 440,
+      "h": 600,
+      "r": -2.4534396352722885,
+      "z": 14.0,
+      "order": 86,
+      "zone": "SUSPECTS",
+      "asset": "parts/su1.png",
+      "fields": [
+        {
+          "label": "CONCEPT:",
+          "x": 26.0,
+          "y": 468.6,
+          "w": 388.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 384
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 36.0,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "SOLID - weight and silhouette"
+      },
+      "photos": {
+        "0": "media/solid-diagram.jpg"
+      }
+    },
+    {
+      "id": "su2",
+      "kind": "paper",
+      "x": 5630.0,
+      "y": 1820.0,
+      "w": 440,
+      "h": 600,
+      "r": 0.984744642896121,
+      "z": 16.0,
+      "order": 87,
+      "zone": "SUSPECTS",
+      "asset": "parts/su2.png",
+      "fields": [
+        {
+          "label": "CONCEPT:",
+          "x": 26.0,
+          "y": 468.6,
+          "w": 388.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 384
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 36.0,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "CAVITY - moving through hollowed space"
+      },
+      "photos": {
+        "0": "media/cavity-diagram.jpg"
+      }
+    },
+    {
+      "id": "su3",
+      "kind": "paper",
+      "x": 6280.0,
+      "y": 1790.0,
+      "w": 440,
+      "h": 600,
+      "r": 2.5275984828756353,
+      "z": 18.0,
+      "order": 88,
+      "zone": "SUSPECTS",
+      "asset": "parts/su3.png",
+      "fields": [
+        {
+          "label": "CONCEPT:",
+          "x": 26.0,
+          "y": 468.6,
+          "w": 388.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 384
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 36.0,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "PLANE / LINE - color and surface"
+      },
+      "photos": {
+        "0": "media/plane-diagram.jpg"
+      }
+    },
+    {
+      "id": "th1",
+      "kind": "paper",
+      "x": 240.0,
+      "y": 3020.0,
+      "w": 560,
+      "h": 500,
+      "r": 0.6366924813574552,
+      "z": 12.0,
+      "order": 90,
+      "zone": "THEORY",
+      "asset": "parts/th1.png",
+      "fields": [
+        {
+          "label": "QUOTE:",
+          "x": 47.6,
+          "y": 310.6,
+          "w": 464.79999999999995,
+          "h": 39.6
+        },
+        {
+          "label": "SOURCE, PAGE:",
+          "x": 47.6,
+          "y": 451.0,
+          "w": 464.79999999999995,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 280.0,
+        "y": 30.0,
+        "color": "yellow"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Steen Eiler Rasmussen, Experiencing Architecture, p. 40",
+        "0": "\"you breathe the air of the place, hear its sounds\""
+      }
+    },
+    {
+      "id": "th2",
+      "kind": "paper",
+      "x": 900.0,
+      "y": 3040.0,
+      "w": 560,
+      "h": 500,
+      "r": 2.72316884265392,
+      "z": 14.0,
+      "order": 91,
+      "zone": "THEORY",
+      "asset": "parts/th2.png",
+      "fields": [
+        {
+          "label": "QUOTE:",
+          "x": 47.6,
+          "y": 310.6,
+          "w": 464.79999999999995,
+          "h": 39.6
+        },
+        {
+          "label": "SOURCE, PAGE:",
+          "x": 47.6,
+          "y": 451.0,
+          "w": 464.79999999999995,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 280.0,
+        "y": 30.0,
+        "color": "yellow"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Steen Eiler Rasmussen, Experiencing Architecture, p. 71",
+        "0": "\"The little entrance court has become a stage\""
+      }
+    },
+    {
+      "id": "th3",
+      "kind": "paper",
+      "x": 1560.0,
+      "y": 3010.0,
+      "w": 560,
+      "h": 500,
+      "r": -4.003560948705879,
+      "z": 16.0,
+      "order": 92,
+      "zone": "THEORY",
+      "asset": "parts/th3.png",
+      "fields": [
+        {
+          "label": "QUOTE:",
+          "x": 47.6,
+          "y": 310.6,
+          "w": 464.79999999999995,
+          "h": 39.6
+        },
+        {
+          "label": "SOURCE, PAGE:",
+          "x": 47.6,
+          "y": 451.0,
+          "w": 464.79999999999995,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 280.0,
+        "y": 30.0,
+        "color": "yellow"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Steen Eiler Rasmussen, Experiencing Architecture, p. 85",
+        "0": "\"figured color planes\""
+      }
+    },
+    {
+      "id": "ver",
+      "kind": "paper",
+      "x": 3100.0,
+      "y": 2990.0,
+      "w": 1000,
+      "h": 500,
+      "r": 3.4802874541787205,
+      "z": 20.0,
+      "order": 94,
+      "zone": "VERDICT",
+      "asset": "parts/ver.png",
+      "fields": [
+        {
+          "label": "WHAT THIS SPACE IS REALLY ABOUT:",
+          "x": 50.0,
+          "y": 183.1,
+          "w": 900.0,
+          "h": 66.60000000000001
+        },
+        {
+          "label": "BECAUSE:",
+          "x": 50.0,
+          "y": 378.1,
+          "w": 900.0,
+          "h": 66.60000000000001
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 500.0,
+        "y": 30.0,
+        "color": "red"
+      },
+      "fix": "pin",
+      "values": {
+        "1": "Solid, cavity, contrast and plane make different atmospheres: permanence, enclosure, drama and lightness.",
+        "0": "Architecture is experienced with the whole body, not as a picture."
+      }
+    },
+    {
+      "id": "pr1",
+      "kind": "paper",
+      "x": 4980.0,
+      "y": 3041.5,
+      "w": 440,
+      "h": 457,
+      "r": -0.34267245183573963,
+      "z": 14.0,
+      "order": 96,
+      "zone": "PRECEDENTS",
+      "asset": "parts/pr1.png",
+      "fields": [
+        {
+          "label": "PROJECT / FILM / ARTWORK:",
+          "x": 28.0,
+          "y": 368.0,
+          "w": 386.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHY IT MATTERS:",
+          "x": 28.0,
+          "y": 412.0,
+          "w": 386.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 291
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 27.419999999999998,
+        "color": "blue"
+      },
+      "fix": "tape",
+      "values": {
+        "1": "Rugs turn a carved facade into figured color planes.",
+        "0": "S. Mark's Square, Venice - p. 84"
+      },
+      "photos": {
+        "0": "media/st-marks-square.jpg"
+      }
+    },
+    {
+      "id": "pr2",
+      "kind": "paper",
+      "x": 5630.0,
+      "y": 3071.5,
+      "w": 440,
+      "h": 457,
+      "r": -5.101869939798633,
+      "z": 16.0,
+      "order": 97,
+      "zone": "PRECEDENTS",
+      "asset": "parts/pr2.png",
+      "fields": [
+        {
+          "label": "PROJECT / FILM / ARTWORK:",
+          "x": 28.0,
+          "y": 368.0,
+          "w": 386.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHY IT MATTERS:",
+          "x": 28.0,
+          "y": 412.0,
+          "w": 386.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 291
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 27.419999999999998,
+        "color": "blue"
+      },
+      "fix": "tape",
+      "values": {
+        "1": "Checkered marble makes the massive upper part read as a light, tent-like surface.",
+        "0": "Doge's Palace - pp. 85-86"
+      },
+      "photos": {
+        "0": "media/doges-palace.jpg"
+      }
+    },
+    {
+      "id": "pr3",
+      "kind": "paper",
+      "x": 6280.0,
+      "y": 3041.5,
+      "w": 440,
+      "h": 457,
+      "r": -3.1204559363733595,
+      "z": 18.0,
+      "order": 98,
+      "zone": "PRECEDENTS",
+      "asset": "parts/pr3.png",
+      "fields": [
+        {
+          "label": "PROJECT / FILM / ARTWORK:",
+          "x": 28.0,
+          "y": 368.0,
+          "w": 386.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHY IT MATTERS:",
+          "x": 28.0,
+          "y": 412.0,
+          "w": 386.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [
+        {
+          "x": 26,
+          "y": 26,
+          "w": 388,
+          "h": 291
+        }
+      ],
+      "pin": {
+        "x": 220.0,
+        "y": 27.419999999999998,
+        "color": "blue"
+      },
+      "fix": "tape",
+      "values": {
+        "1": "Smooth painted houses become color planes without volume.",
+        "0": "Pessac - Le Corbusier - pp. 94-96"
+      },
+      "photos": {
+        "0": "media/pessac.jpg"
+      }
+    },
+    {
+      "id": "le1",
+      "kind": "paper",
+      "x": 5505.0,
+      "y": 3955.0,
+      "w": 290,
+      "h": 290,
+      "r": 5.194305415732515,
+      "z": 22.799999999999997,
+      "order": 108,
+      "zone": "LEADS",
+      "asset": "parts/le1.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "Is a louvred wall a solid, a cavity, a plane, or Rasmussen's line between them?"
+      }
+    },
+    {
+      "id": "wi2",
+      "kind": "paper",
+      "x": 5780.0,
+      "y": 508.0,
+      "w": 300,
+      "h": 444,
+      "r": -4.445188895539718,
+      "z": 20.0,
+      "order": 69,
+      "zone": "WITNESSES",
+      "asset": "parts/wi2.png",
+      "fields": [
+        {
+          "label": "WITNESS 2 · NAME:",
+          "x": 20.0,
+          "y": 382.86,
+          "w": 262.0,
+          "h": 27.0
+        }
+      ],
+      "slots": [
+        {
+          "x": 18,
+          "y": 18,
+          "w": 264,
+          "h": 330
+        }
+      ],
+      "pin": {
+        "x": 150.0,
+        "y": 26.64,
+        "color": "yellow"
+      },
+      "fix": "tape",
+      "values": {
+        "0": "Carli cave temple"
+      },
+      "photos": {
+        "0": "media/carli-cave-temple.jpg"
+      }
+    },
+    {
+      "id": "wq2",
+      "kind": "paper",
+      "x": 5680.0,
+      "y": 1090.0,
+      "w": 500,
+      "h": 300,
+      "r": 5.1162933283648195,
+      "z": 12.0,
+      "order": 70,
+      "zone": "WITNESSES",
+      "asset": "parts/wq2.png",
+      "fields": [
+        {
+          "label": "QUOTE:",
+          "x": 25.0,
+          "y": 79.6,
+          "w": 450.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHO / ROLE / HOW THEY USE IT:",
+          "x": 25.0,
+          "y": 211.6,
+          "w": 450.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 250.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "Carving the rock makes the room.",
+        "1": "Visual evidence · Rasmussen, p. 49"
+      },
+      "font": 22
+    },
+    {
+      "id": "wi3",
+      "kind": "paper",
+      "x": 6410.0,
+      "y": 478.0,
+      "w": 300,
+      "h": 444,
+      "r": 3.763950081344602,
+      "z": 14.0,
+      "order": 71,
+      "zone": "WITNESSES",
+      "asset": "parts/wi3.png",
+      "fields": [
+        {
+          "label": "WITNESS 3 · NAME:",
+          "x": 20.0,
+          "y": 382.86,
+          "w": 262.0,
+          "h": 27.0
+        }
+      ],
+      "slots": [
+        {
+          "x": 18,
+          "y": 18,
+          "w": 264,
+          "h": 330
+        }
+      ],
+      "pin": {
+        "x": 150.0,
+        "y": 26.64,
+        "color": "yellow"
+      },
+      "fix": "tape",
+      "values": {
+        "0": "Doge’s Palace"
+      },
+      "photos": {
+        "0": "media/doges-palace.jpg"
+      }
+    },
+    {
+      "id": "wq3",
+      "kind": "paper",
+      "x": 6310.0,
+      "y": 1060.0,
+      "w": 500,
+      "h": 300,
+      "r": -1.7330918247160143,
+      "z": 16.0,
+      "order": 72,
+      "zone": "WITNESSES",
+      "asset": "parts/wq3.png",
+      "fields": [
+        {
+          "label": "QUOTE:",
+          "x": 25.0,
+          "y": 79.6,
+          "w": 450.0,
+          "h": 39.6
+        },
+        {
+          "label": "WHO / ROLE / HOW THEY USE IT:",
+          "x": 25.0,
+          "y": 211.6,
+          "w": 450.0,
+          "h": 39.6
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 250.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "Pattern makes the upper mass look lighter.",
+        "1": "Visual evidence · Rasmussen, pp. 85–86"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl1",
+      "kind": "paper",
+      "x": 680.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 12.0,
+      "order": 100,
+      "zone": "TIMELINE",
+      "asset": "parts/tl1.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "01 · Read the outline · p. 47"
+      },
+      "photos": {
+        "0": "media/vase-triad.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl2",
+      "kind": "paper",
+      "x": 1460.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 14.0,
+      "order": 101,
+      "zone": "TIMELINE",
+      "asset": "parts/tl2.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "02 · Carve the cavity · p. 49"
+      },
+      "photos": {
+        "0": "media/carli-cave-temple.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl3",
+      "kind": "paper",
+      "x": 2240.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 16.0,
+      "order": 102,
+      "zone": "TIMELINE",
+      "asset": "parts/tl3.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "03 · Compare two gates · pp. 56–59"
+      },
+      "photos": {
+        "0": "media/porta-pia.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl4",
+      "kind": "paper",
+      "x": 3020.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 18.0,
+      "order": 103,
+      "zone": "TIMELINE",
+      "asset": "parts/tl4.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "04 · Enter the narrow lane · pp. 66–71"
+      },
+      "photos": {
+        "0": "media/via-monte-vecchio.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl5",
+      "kind": "paper",
+      "x": 3800.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 20.0,
+      "order": 104,
+      "zone": "TIMELINE",
+      "asset": "parts/tl5.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "05 · Emerge into the court · pp. 66–71"
+      },
+      "photos": {
+        "0": "media/santa-maria-della-pace.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "tl6",
+      "kind": "paper",
+      "x": 4580.0,
+      "y": 4037.5,
+      "w": 540,
+      "h": 445,
+      "r": 0.0,
+      "z": 12.0,
+      "order": 105,
+      "zone": "TIMELINE",
+      "asset": "parts/tl6.png",
+      "fields": [
+        {
+          "label": "BEAT:",
+          "x": 27.0,
+          "y": 398.44,
+          "w": 486.0,
+          "h": 43.2
+        }
+      ],
+      "slots": [
+        {
+          "x": 27,
+          "y": 64,
+          "w": 486,
+          "h": 273
+        }
+      ],
+      "pin": {
+        "x": 270.0,
+        "y": 26.7,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "06 · Read the façade as planes · pp. 94–96"
+      },
+      "photos": {
+        "0": "media/pessac.jpg"
+      },
+      "font": 22
+    },
+    {
+      "id": "legend",
+      "kind": "paper",
+      "x": 200.0,
+      "y": 4150.0,
+      "w": 380,
+      "h": 260,
+      "r": 5.1,
+      "z": 14.0,
+      "order": 106,
+      "zone": "TIMELINE",
+      "asset": "parts/legend.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 30.400000000000002,
+          "y": 78.0,
+          "w": 319.2,
+          "h": 156.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 190.0,
+        "y": 26,
+        "color": "white"
+      },
+      "fix": "pin",
+      "values": {
+        "0": "Follow the reading from outline, to enclosure, to movement, to surface."
+      },
+      "font": 26
+    },
+    {
+      "id": "le2",
+      "kind": "paper",
+      "x": 5955.0,
+      "y": 3955.0,
+      "w": 290,
+      "h": 290,
+      "r": 1.11352962372091,
+      "z": 24.799999999999997,
+      "order": 109,
+      "zone": "LEADS",
+      "asset": "parts/le2.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "If you reverse the route, where does the sense of release go?"
+      },
+      "font": 26
+    },
+    {
+      "id": "le3",
+      "kind": "paper",
+      "x": 6405.0,
+      "y": 3955.0,
+      "w": 290,
+      "h": 290,
+      "r": -3.4971166420873914,
+      "z": 16.799999999999997,
+      "order": 110,
+      "zone": "LEADS",
+      "asset": "parts/le3.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "Would the court feel as open under an overcast sky?"
+      },
+      "font": 26
+    },
+    {
+      "id": "le4",
+      "kind": "paper",
+      "x": 5505.0,
+      "y": 4325.0,
+      "w": 290,
+      "h": 290,
+      "r": 4.733010328617135,
+      "z": 18.799999999999997,
+      "order": 111,
+      "zone": "LEADS",
+      "asset": "parts/le4.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "Where would footsteps echo longer: in the lane or in the court?"
+      },
+      "font": 26
+    },
+    {
+      "id": "le5",
+      "kind": "paper",
+      "x": 5955.0,
+      "y": 4325.0,
+      "w": 290,
+      "h": 290,
+      "r": 0.15010183352904383,
+      "z": 20.799999999999997,
+      "order": 112,
+      "zone": "LEADS",
+      "asset": "parts/le5.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "If both gates were lit the same way, would they still feel different?"
+      },
+      "font": 26
+    },
+    {
+      "id": "le6",
+      "kind": "paper",
+      "x": 6405.0,
+      "y": 4325.0,
+      "w": 290,
+      "h": 290,
+      "r": 6.266781304154848,
+      "z": 22.799999999999997,
+      "order": 113,
+      "zone": "LEADS",
+      "asset": "parts/le6.png",
+      "fields": [
+        {
+          "label": "Question",
+          "x": 23.2,
+          "y": 87.0,
+          "w": 243.6,
+          "h": 174.0
+        }
+      ],
+      "slots": [],
+      "pin": {
+        "x": 145.0,
+        "y": 26,
+        "color": "yellow"
+      },
+      "fix": "none",
+      "values": {
+        "0": "Can a façade look lighter through pattern alone? Try it in grayscale."
+      },
+      "font": 26
+    }
+  ]
+}
