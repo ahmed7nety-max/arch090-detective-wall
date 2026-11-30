@@ -102,8 +102,8 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) moveCursor(null);
 });
 
-let muted=true,unlocked=false;
-const pageRustle = 'paper.mp3?v=page-rustle';
+let muted=true;
+const pageRustle = 'paper.mp3?v=soft-page-turn';
 const clip = new Audio(pageRustle);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const paperByZone = {
@@ -125,7 +125,7 @@ const tilt={x:0,y:0,targetX:0,targetY:0,frame:0};
 const status=s=>$('status').textContent=s;
 function rustle(source) {
   const now = performance.now();
-  if (muted || !unlocked || !clip.paused || now < nextPaperAt) return;
+  if (muted || !clip.paused || now < nextPaperAt) return;
   nextPaperAt = now + 950;
   if (clip.getAttribute('src') !== source) clip.src = source;
   clip.currentTime = 0;
@@ -136,8 +136,7 @@ function schedulePaper(zone) {
   if (muted) return;
   hoverAudioTimer = setTimeout(() => rustle(paperByZone[zone] || pageRustle), 140);
 }
-addEventListener('pointerdown',()=>{unlocked=true;},{once:true});
-$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'Sound off':'Sound on';$('mute').setAttribute('aria-pressed',!muted);clearTimeout(hoverAudioTimer);if(muted)clip.pause();else{nextPaperAt=0;rustle(pageRustle);}};
+$('mute').onclick=()=>{muted=!muted;$('mute').textContent=muted?'Sound off':'Sound on';$('mute').setAttribute('aria-pressed',!muted);clearTimeout(hoverAudioTimer);if(muted)clip.pause();else nextPaperAt=0;};
 function apply(anim=false){world.classList.toggle('anim',anim);world.style.transform=`translate(${view.x}px,${view.y}px) scale(${view.s})`; $('zoom').textContent=Math.round(view.s*100)+'%';}
 function fitBox(x0,y0,x1,y1,pad){const s=Math.min(innerWidth/(x1-x0),(innerHeight-140)/(y1-y0))*pad;view={s,x:innerWidth/2-s*(x0+x1)/2,y:innerHeight/2+10-s*(y0+y1)/2};}
 function overview(){fitBox(0,0,W,H,.96);zoomed=false;apply(true);clearHover();resetTilt(true);}

@@ -30,5 +30,5 @@ The board uses short edits of six CC0 recordings. The sound setting also control
 - Evidence and Suspects use [shuffling lined paper by 12beesinatrenchcoat](https://freesound.org/people/12beesinatrenchcoat/sounds/653953/).
 - Witnesses and Timeline use [notebook pages by Mihacappy](https://freesound.org/people/Mihacappy/sounds/814247/).
 - Case and Verdict use [folding paper by Anthousai](https://freesound.org/people/Anthousai/sounds/398896/).
-- Theory and Precedents use [Paper Rustle by BenjaminNelan](https://freesound.org/people/BenjaminNelan/sounds/353125/).
+- Theory and Precedents use [a book page turn by vibe_crc](https://freesound.org/people/vibe_crc/sounds/59879/).
 - Leads uses [crumpled paper by HenKonen](https://freesound.org/people/HenKonen/sounds/757230/).
