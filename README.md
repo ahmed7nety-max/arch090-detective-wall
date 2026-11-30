@@ -24,4 +24,11 @@ The functional headless session passed eight of ten grouped checks: asset loadin
 
 ## Audio credit
 
-The hover sound is a short edit of [Paper Rustle by BenjaminNelan](https://freesound.org/people/BenjaminNelan/sounds/353125/), released under CC0.
+The board uses short edits of six CC0 recordings. The sound setting also controls hover playback.
+
+- Scene and Sensory Traces use [a loose sheet by stevielematt](https://freesound.org/people/stevielematt/sounds/707835/).
+- Evidence and Suspects use [shuffling lined paper by 12beesinatrenchcoat](https://freesound.org/people/12beesinatrenchcoat/sounds/653953/).
+- Witnesses and Timeline use [notebook pages by Mihacappy](https://freesound.org/people/Mihacappy/sounds/814247/).
+- Case and Verdict use [folding paper by Anthousai](https://freesound.org/people/Anthousai/sounds/398896/).
+- Theory and Precedents use [Paper Rustle by BenjaminNelan](https://freesound.org/people/BenjaminNelan/sounds/353125/).
+- Leads uses [crumpled paper by HenKonen](https://freesound.org/people/HenKonen/sounds/757230/).
